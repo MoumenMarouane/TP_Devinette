@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Jeu des verres</string>
+    <string name="title">Le jeu des verres</string>
+    <string name="instruction">La pièce est cachée sous un verre. À vous de la retrouver !</string>
+    <string name="score_label">Score</string>
+    <string name="attempts_label">Tentatives</string>
+    <string name="correct_label">Bonnes réponses</string>
+    <string name="choose_prompt">Choisissez un verre</string>
+    <string name="new_game">Nouvelle partie</string>
+    <string name="replay">Rejouer</string>
+    <string name="correct_result">Bien joué ! Vous avez trouvé la pièce.</string>
+    <string name="incorrect_result">Raté ! La pièce était sous le verre %1$d.</string>
+    <string name="bottle_description">Verre %1$d</string>
+    <string name="ball_description">Pièce</string>
+    <string name="history_title">Historique des parties</string>
+    <string name="no_history">Aucune partie terminée pour le moment.</string>
+    <string name="player_level">Joueur : %1$s · Niveau débloqué : %2$d</string>
+    <string name="history_row">%1$s · Niveau %2$d · %3$s · choix %4$d/%5$d</string>
+    <string name="history_win">Gagnée</string>
+    <string name="history_loss">Perdue</string>
+</resources>

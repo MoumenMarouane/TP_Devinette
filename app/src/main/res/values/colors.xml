@@ -1,0 +1,13 @@
+<resources>
+    <color name="ink">#172033</color>
+    <color name="muted">#64748B</color>
+    <color name="background">#F4F7FC</color>
+    <color name="blue">#2356D8</color>
+    <color name="blue_dark">#173B9A</color>
+    <color name="blue_pale">#EAF0FF</color>
+    <color name="green">#16836B</color>
+    <color name="red">#D84A58</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bottle">#77A7FF</color>
+    <color name="bottle_dark">#3972DE</color>
+</resources>
