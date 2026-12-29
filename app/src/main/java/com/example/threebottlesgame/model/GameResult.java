@@ -6,7 +6,7 @@ public final class GameResult {
     private final int chosenBottle;
     private final int ballBottle;
 
-    GameResult(boolean correct, int chosenBottle, int ballBottle) {
+    public GameResult(boolean correct, int chosenBottle, int ballBottle) {
         this.correct = correct;
         this.chosenBottle = chosenBottle;
         this.ballBottle = ballBottle;

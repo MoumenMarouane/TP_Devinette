@@ -1,9 +1,9 @@
 package com.example.threebottlesgame.model;
 
 public final class Niveau {
-    private final int niveau, nbrVerre, speed, nbrRotation, nbrTentative;
+    private int niveau, nbrVerre, speed, nbrRotation, nbrTentative;
+    public Niveau() { }
     public Niveau(int niveau, int nbrVerre, int speed, int nbrRotation, int nbrTentative) {
-        if (niveau < 1 || nbrVerre < 2 || nbrVerre > 5 || speed < 1 || nbrRotation < 0 || nbrTentative < 1) throw new IllegalArgumentException("Configuration de niveau invalide.");
         this.niveau=niveau; this.nbrVerre=nbrVerre; this.speed=speed; this.nbrRotation=nbrRotation; this.nbrTentative=nbrTentative;
     }
     public int getNiveau() { return niveau; }
@@ -11,4 +11,9 @@ public final class Niveau {
     public int getSpeed() { return speed; }
     public int getNbrRotation() { return nbrRotation; }
     public int getNbrTentative() { return nbrTentative; }
+    public void setNiveau(int niveau) { this.niveau = niveau; }
+    public void setNbrVerre(int nbrVerre) { this.nbrVerre = nbrVerre; }
+    public void setSpeed(int speed) { this.speed = speed; }
+    public void setNbrRotation(int nbrRotation) { this.nbrRotation = nbrRotation; }
+    public void setNbrTentative(int nbrTentative) { this.nbrTentative = nbrTentative; }
 }
